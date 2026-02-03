@@ -1,0 +1,23 @@
+Analyzing main.dart...                                          
+
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:7:10 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:33:18 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:46:31 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:51:34 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:75:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:76:21 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\main.dart:78:33 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:79:25 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:80:47 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:81:25 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:82:25 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:83:47 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:84:25 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:85:25 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:86:47 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:89:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:90:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:116:38 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:118:40 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\main.dart:125:40 - prefer_const_constructors
+
